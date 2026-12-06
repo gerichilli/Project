@@ -1,0 +1,47 @@
+{
+ "dong_batch": 141262,
+ "dong_stream": 142558,
+ "moc_chot_cuoi": "2025-04-20 18:00:00",
+ "khoa_lap_o_stream": 0,
+ "chi_co_o_batch": 0,
+ "chi_co_o_stream": 1296,
+ "trong_do_la_gio_thieu_sau_ban_ghi_cuoi": 1296,
+ "lech": {
+  "ngoai_khoang": 0,
+  "mat_tin_hieu": 0,
+  "dung_yen": 0,
+  "nhay_vot": 0,
+  "z_cao": 0,
+  "bien_thien_cao": 0,
+  "lop3": 0,
+  "a": 0,
+  "b": 0,
+  "c": 0,
+  "n_raw": 0,
+  "n_ok": 0,
+  "chay_thieu": 0,
+  "n_lan_can": 0,
+  "x": 0,
+  "z": 0,
+  "dz": 0,
+  "z_lan_can": 0
+ },
+ "lech_tuyet_doi_lon_nhat": {
+  "x": 0.0,
+  "z": 3.4638958368304884e-14,
+  "dz": 7.460698725481052e-14,
+  "z_lan_can": 1.7763568394002505e-14
+ },
+ "ban_ghi_bi_loai_vi_qua_tre": 0,
+ "job1": {
+  "so_batch": 184,
+  "dong_vao": 119726,
+  "spark_bao_loai_vi_watermark": 0
+ },
+ "job2": {
+  "so_batch": 33,
+  "dong_vao": 143398,
+  "spark_bao_loai_vi_watermark": 0
+ },
+ "DAT": true
+}

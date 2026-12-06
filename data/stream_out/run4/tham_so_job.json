@@ -1,0 +1,9 @@
+{
+ "out": "/data/stream_out/run4",
+ "topic": "pm25.raw",
+ "watermark": "6 hours",
+ "trigger": "1 second",
+ "max_offsets": 50000,
+ "nguong_tren": 1000.0,
+ "no_deadletter": false
+}

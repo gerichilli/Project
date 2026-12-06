@@ -1,0 +1,76 @@
+{
+ "dac_trung": [
+  "x0",
+  "lag_1",
+  "lag_2",
+  "lag_3",
+  "lag_6",
+  "lag_12",
+  "lag_24",
+  "lag_48",
+  "lag_168",
+  "diff_1",
+  "roll_mean_3",
+  "roll_std_3",
+  "roll_min_3",
+  "roll_max_3",
+  "roll_mean_6",
+  "roll_std_6",
+  "roll_min_6",
+  "roll_max_6",
+  "roll_mean_24",
+  "roll_std_24",
+  "roll_min_24",
+  "roll_max_24",
+  "gio_sin",
+  "gio_cos",
+  "thu_sin",
+  "thu_cos",
+  "thang_sin",
+  "thang_cos",
+  "n_thieu_24",
+  "gio_tu_lan_cuoi",
+  "n_co_24",
+  "tp_med_0",
+  "tp_med_1",
+  "tp_med_24",
+  "lech_tp",
+  "n_tram",
+  "ma_cam_bien",
+  "ma_thanh_pho"
+ ],
+ "phan_loai": [
+  "ma_cam_bien",
+  "ma_thanh_pho"
+ ],
+ "ma_cam_bien": {
+  "21632": 0,
+  "21631": 1
+ },
+ "moc": [
+  1,
+  6,
+  24
+ ],
+ "tham_so": {
+  "1": {
+   "num_leaves": 63,
+   "min_child_samples": 50,
+   "so_cay": 173
+  },
+  "6": {
+   "num_leaves": 63,
+   "min_child_samples": 200,
+   "so_cay": 162
+  },
+  "24": {
+   "num_leaves": 15,
+   "min_child_samples": 200,
+   "so_cay": 189
+  }
+ },
+ "phien_ban_du_lieu": "sach_co",
+ "lich_su_toi_thieu_gio": 200,
+ "ten": "dai_su_quan",
+ "hoc_den": "2023-12-31"
+}

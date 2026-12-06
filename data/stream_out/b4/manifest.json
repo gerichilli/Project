@@ -1,0 +1,32 @@
+{
+ "ban_ghi_goc": 117390,
+ "thong_diep_hop_le_da_gui": 119701,
+ "ban_sao_trung": 2311,
+ "thong_diep_hong": 25,
+ "dao_thu_tu": 5796,
+ "tre": 1238,
+ "tu": "2024-02-01 18:00:00+00:00",
+ "den": "2025-04-30 19:00:00+00:00",
+ "so_cam_bien": 23,
+ "giay": 181.64,
+ "thong_diep_moi_giay": 659,
+ "tham_so": {
+  "input": "/data/inject/pm25_raw_inj.parquet",
+  "topic": "pm25.raw",
+  "bootstrap": "kafka:9092",
+  "start": "2024-02-01",
+  "end": "2025-05-01",
+  "city": "hanoi",
+  "speed": 60.0,
+  "p_reorder": 0.05,
+  "reorder_max": 3,
+  "p_late": 0.01,
+  "late_max": 48,
+  "p_dup": 0.02,
+  "dup_max": 6,
+  "n_bad": 25,
+  "replicas": 1,
+  "seed": 42,
+  "manifest": "/data/stream_out/b4/manifest.parquet"
+ }
+}

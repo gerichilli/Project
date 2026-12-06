@@ -1,0 +1,363 @@
+{
+ "kho": {
+  "dong": 142558,
+  "co_gia_tri": 116031,
+  "cam_bien": 23,
+  "tu": "2024-02-01 18:00:00",
+  "den": "2025-04-20 18:00:00",
+  "khoa_trung": 0
+ },
+ "du_bao": {
+  "dong": 232062,
+  "mo_hinh": [
+   "dai_su_quan",
+   "mang_tram"
+  ],
+  "khoa_trung": 0,
+  "so_batch": 65
+ },
+ "A_cung_kho": {
+  "dai_su_quan": {
+   "ngoai_tuyen": 116031,
+   "trong_luong": 116031,
+   "khop_khoa": 116031,
+   "chi_ngoai_tuyen": 0,
+   "chi_trong_luong": 0,
+   "h1": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "h6": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "h24": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "DAT": true
+  },
+  "mang_tram": {
+   "ngoai_tuyen": 116031,
+   "trong_luong": 116031,
+   "khop_khoa": 116031,
+   "chi_ngoai_tuyen": 0,
+   "chi_trong_luong": 0,
+   "h1": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "h6": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "h24": {
+    "lech_lon_nhat": 0.0,
+    "so_lech_tren_1e-6": 0
+   },
+   "DAT": true
+  }
+ },
+ "B_so_buoc5": {
+  "khop_khoa": 6512,
+  "x0_khac": 0,
+  "200_gio_dau": {
+   "n": 198,
+   "h1": {
+    "trung_khop": 99,
+    "lech_tren_0.5": 18,
+    "lech_lon_nhat": 4.769
+   },
+   "h6": {
+    "trung_khop": 45,
+    "lech_tren_0.5": 98,
+    "lech_lon_nhat": 8.904
+   },
+   "h24": {
+    "trung_khop": 44,
+    "lech_tren_0.5": 105,
+    "lech_lon_nhat": 10.224
+   }
+  },
+  "tu_gio_200": {
+   "n": 6314,
+   "h1": {
+    "trung_khop": 6307,
+    "lech_tren_0.5": 0,
+    "lech_lon_nhat": 0.483
+   },
+   "h6": {
+    "trung_khop": 6298,
+    "lech_tren_0.5": 15,
+    "lech_lon_nhat": 3.53
+   },
+   "h24": {
+    "trung_khop": 6299,
+    "lech_tren_0.5": 15,
+    "lech_lon_nhat": 5.476
+   }
+  },
+  "kho_so_voi_batch": {
+   "x_khac": 0,
+   "chi_mot_ben_co_x": 0,
+   "co_khac": 1298,
+   "co_khac_tram_7441": 74
+  }
+ },
+ "C_sai_so": {
+  "2024 (02–12)|tram_dai_su_quan|h1": {
+   "persistence": {
+    "n": 6428,
+    "MAE": 7.785,
+    "RMSE": 13.075
+   },
+   "dai_su_quan": {
+    "n": 6428,
+    "MAE": 7.477,
+    "RMSE": 12.202,
+    "skill_rmse": 0.0668
+   },
+   "mang_tram": {
+    "n": 6428,
+    "MAE": 6.672,
+    "RMSE": 10.417,
+    "skill_rmse": 0.2033
+   }
+  },
+  "2024 (02–12)|tram_dai_su_quan|h6": {
+   "persistence": {
+    "n": 6370,
+    "MAE": 17.476,
+    "RMSE": 26.313
+   },
+   "dai_su_quan": {
+    "n": 6370,
+    "MAE": 13.724,
+    "RMSE": 20.482,
+    "skill_rmse": 0.2216
+   },
+   "mang_tram": {
+    "n": 6370,
+    "MAE": 11.382,
+    "RMSE": 16.763,
+    "skill_rmse": 0.3629
+   }
+  },
+  "2024 (02–12)|tram_dai_su_quan|h24": {
+   "persistence": {
+    "n": 6304,
+    "MAE": 18.242,
+    "RMSE": 27.064
+   },
+   "dai_su_quan": {
+    "n": 6304,
+    "MAE": 15.574,
+    "RMSE": 22.938,
+    "skill_rmse": 0.1525
+   },
+   "mang_tram": {
+    "n": 6304,
+    "MAE": 14.181,
+    "RMSE": 20.849,
+    "skill_rmse": 0.2296
+   }
+  },
+  "2024 (02–12)|moi_cam_bien_tru_tram_hong|h1": {
+   "persistence": {
+    "n": 88091,
+    "MAE": 5.56,
+    "RMSE": 9.991
+   },
+   "dai_su_quan": {
+    "n": 88091,
+    "MAE": 5.516,
+    "RMSE": 9.44,
+    "skill_rmse": 0.0551
+   },
+   "mang_tram": {
+    "n": 88091,
+    "MAE": 4.727,
+    "RMSE": 7.882,
+    "skill_rmse": 0.2111
+   }
+  },
+  "2024 (02–12)|moi_cam_bien_tru_tram_hong|h6": {
+   "persistence": {
+    "n": 83980,
+    "MAE": 13.663,
+    "RMSE": 21.569
+   },
+   "dai_su_quan": {
+    "n": 83980,
+    "MAE": 11.492,
+    "RMSE": 17.33,
+    "skill_rmse": 0.1965
+   },
+   "mang_tram": {
+    "n": 83980,
+    "MAE": 8.725,
+    "RMSE": 13.162,
+    "skill_rmse": 0.3898
+   }
+  },
+  "2024 (02–12)|moi_cam_bien_tru_tram_hong|h24": {
+   "persistence": {
+    "n": 81568,
+    "MAE": 14.364,
+    "RMSE": 22.228
+   },
+   "dai_su_quan": {
+    "n": 81568,
+    "MAE": 13.084,
+    "RMSE": 19.615,
+    "skill_rmse": 0.1176
+   },
+   "mang_tram": {
+    "n": 81568,
+    "MAE": 11.757,
+    "RMSE": 17.219,
+    "skill_rmse": 0.2253
+   }
+  },
+  "2025 (01–04)|tram_dai_su_quan|h1": {
+   "persistence": {
+    "n": 2248,
+    "MAE": 8.87,
+    "RMSE": 17.933
+   },
+   "dai_su_quan": {
+    "n": 2248,
+    "MAE": 8.317,
+    "RMSE": 15.507,
+    "skill_rmse": 0.1353
+   },
+   "mang_tram": {
+    "n": 2248,
+    "MAE": 8.245,
+    "RMSE": 15.463,
+    "skill_rmse": 0.1377
+   }
+  },
+  "2025 (01–04)|tram_dai_su_quan|h6": {
+   "persistence": {
+    "n": 2228,
+    "MAE": 21.476,
+    "RMSE": 33.636
+   },
+   "dai_su_quan": {
+    "n": 2228,
+    "MAE": 17.973,
+    "RMSE": 26.853,
+    "skill_rmse": 0.2017
+   },
+   "mang_tram": {
+    "n": 2228,
+    "MAE": 19.124,
+    "RMSE": 28.066,
+    "skill_rmse": 0.1656
+   }
+  },
+  "2025 (01–04)|tram_dai_su_quan|h24": {
+   "persistence": {
+    "n": 2198,
+    "MAE": 25.423,
+    "RMSE": 36.839
+   },
+   "dai_su_quan": {
+    "n": 2198,
+    "MAE": 23.342,
+    "RMSE": 32.606,
+    "skill_rmse": 0.1149
+   },
+   "mang_tram": {
+    "n": 2198,
+    "MAE": 22.373,
+    "RMSE": 32.125,
+    "skill_rmse": 0.128
+   }
+  },
+  "2025 (01–04)|moi_cam_bien_tru_tram_hong|h1": {
+   "persistence": {
+    "n": 20571,
+    "MAE": 6.835,
+    "RMSE": 12.323
+   },
+   "dai_su_quan": {
+    "n": 20571,
+    "MAE": 6.724,
+    "RMSE": 11.527,
+    "skill_rmse": 0.0646
+   },
+   "mang_tram": {
+    "n": 20571,
+    "MAE": 6.345,
+    "RMSE": 10.967,
+    "skill_rmse": 0.11
+   }
+  },
+  "2025 (01–04)|moi_cam_bien_tru_tram_hong|h6": {
+   "persistence": {
+    "n": 20384,
+    "MAE": 18.067,
+    "RMSE": 27.918
+   },
+   "dai_su_quan": {
+    "n": 20384,
+    "MAE": 15.603,
+    "RMSE": 22.88,
+    "skill_rmse": 0.1805
+   },
+   "mang_tram": {
+    "n": 20384,
+    "MAE": 15.192,
+    "RMSE": 22.109,
+    "skill_rmse": 0.2081
+   }
+  },
+  "2025 (01–04)|moi_cam_bien_tru_tram_hong|h24": {
+   "persistence": {
+    "n": 19954,
+    "MAE": 20.446,
+    "RMSE": 28.903
+   },
+   "dai_su_quan": {
+    "n": 19954,
+    "MAE": 18.273,
+    "RMSE": 25.725,
+    "skill_rmse": 0.11
+   },
+   "mang_tram": {
+    "n": 19954,
+    "MAE": 18.072,
+    "RMSE": 25.101,
+    "skill_rmse": 0.1315
+   }
+  }
+ },
+ "D_thoi_gian": {
+  "so_batch": 65,
+  "gio_moi_moi_batch_trung_vi": 2191.0,
+  "dong_lich_su_trung_vi": 9212.0,
+  "s_doc": {
+   "trung_vi": 0.335,
+   "p95": 0.481,
+   "tong": 23.7
+  },
+  "s_dac_trung": {
+   "trung_vi": 0.078,
+   "p95": 0.104,
+   "tong": 4.9
+  },
+  "s_mo_hinh_ghi": {
+   "trung_vi": 0.024,
+   "p95": 0.063,
+   "tong": 1.9
+  },
+  "s_tong": {
+   "trung_vi": 0.458,
+   "p95": 0.6,
+   "tong": 30.6
+  },
+  "du_bao_moi_giay": 7592.7
+ }
+}

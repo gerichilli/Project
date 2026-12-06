@@ -1,0 +1,72 @@
+{
+ "watermark": "6 hours",
+ "so_micro_batch": 182,
+ "kafka_thong_diep": 13492,
+ "kafka_hong": 25,
+ "kafka_hop_le": 13467,
+ "chua_duoc_job_doc": 0,
+ "ban_ghi_goc": 13176,
+ "ban_sao_gui_vao": 291,
+ "dau_ra_silver": 13075,
+ "dau_ra_mo_phong": 13075,
+ "dau_ra_khop_mo_phong_tung_offset": true,
+ "khoa_lap_o_dau_ra": 0,
+ "dong_bi_loai_vi_qua_tre_mo_phong": 104,
+ "dong_bi_loai_vi_qua_tre_spark_bao": 104,
+ "batch_khong_co_nhat_ky_tien_do": [],
+ "ban_sao_bi_khu": 288,
+ "ban_ghi_goc_mat": 101,
+ "ty_le_mat_%": 0.767,
+ "mat_theo_loai_gay_nhieu": {
+  "late": 101
+ },
+ "mat_do_tre_gio_min_max": [
+  11.0,
+  48.0
+ ],
+ "mat_ma_khong_do_qua_tre": 0,
+ "gia_tri_khop_ban_goc": true,
+ "lech_gio_giua_partition_trong_batch_p50_max": [
+  0.5,
+  3.0
+ ],
+ "nhan_lam_sach_dung": true,
+ "nhan": {
+  "ok": 13000,
+  "am_hoac_co": 67,
+  "vuot_nguong_vat_ly": 8
+ },
+ "quet_T_bang_mo_phong": {
+  "1h": {
+   "dong_bi_loai": 127,
+   "ban_ghi_goc_mat": 111,
+   "ty_le_mat_%": 0.842
+  },
+  "3h": {
+   "dong_bi_loai": 109,
+   "ban_ghi_goc_mat": 106,
+   "ty_le_mat_%": 0.804
+  },
+  "6h": {
+   "dong_bi_loai": 104,
+   "ban_ghi_goc_mat": 101,
+   "ty_le_mat_%": 0.767
+  },
+  "12h": {
+   "dong_bi_loai": 87,
+   "ban_ghi_goc_mat": 84,
+   "ty_le_mat_%": 0.638
+  },
+  "24h": {
+   "dong_bi_loai": 57,
+   "ban_ghi_goc_mat": 54,
+   "ty_le_mat_%": 0.41
+  },
+  "48h": {
+   "dong_bi_loai": 0,
+   "ban_ghi_goc_mat": 0,
+   "ty_le_mat_%": 0.0
+  }
+ },
+ "DAT": true
+}

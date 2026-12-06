@@ -1,0 +1,44 @@
+{
+ "seed": 42,
+ "ban_ghi_goc": 118370,
+ "ban_ghi_sau_chen": 117390,
+ "ban_ghi_bi_xoa": 980,
+ "ban_ghi_bi_sua": 11779,
+ "su_kien": {
+  "test": {
+   "dien_rong": 10,
+   "dung_yen": 40,
+   "mat_tin_hieu": 40,
+   "nhay_vot": 40,
+   "nhieu_lon": 40,
+   "troi_dan": 40
+  },
+  "val": {
+   "dien_rong": 10,
+   "dung_yen": 40,
+   "mat_tin_hieu": 40,
+   "nhay_vot": 40,
+   "nhieu_lon": 40,
+   "troi_dan": 40
+  }
+ },
+ "gio_bi_anh_huong": {
+  "dien_rong": 5674,
+  "dung_yen": 1165,
+  "mat_tin_hieu": 980,
+  "nhay_vot": 121,
+  "nhieu_lon": 1086,
+  "troi_dan": 3601
+ },
+ "so_cam_bien_duoc_chen": 22,
+ "tap": {
+  "val": [
+   "2024-02-01",
+   "2024-10-01"
+  ],
+  "test": [
+   "2024-10-01",
+   "2025-03-01"
+  ]
+ }
+}

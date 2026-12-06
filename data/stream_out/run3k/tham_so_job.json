@@ -1,0 +1,9 @@
+{
+ "out": "/data/stream_out/run3k",
+ "topic": "pm25.raw",
+ "watermark": "6 hours",
+ "trigger": "availableNow",
+ "max_offsets": 200,
+ "nguong_tren": 1000.0,
+ "no_deadletter": false
+}

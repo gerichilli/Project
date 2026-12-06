@@ -1,0 +1,12 @@
+{
+ "out": "/data/demo/run",
+ "mo_hinh": "dai_su_quan,mang_tram",
+ "kho_mo_hinh": "/models",
+ "lich_su": 200,
+ "max_files": 64,
+ "trigger": "1 second",
+ "phien_ban": {
+  "lightgbm": "4.6.0",
+  "pandas": "2.0.3"
+ }
+}

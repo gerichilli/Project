@@ -1,0 +1,27 @@
+{
+ "producer_gui_hop_le": 13467,
+ "producer_gui_hong": 25,
+ "kafka_pm25_raw": 13492,
+ "kafka_theo_partition": {
+  "0": 3505,
+  "1": 5163,
+  "2": 2244,
+  "3": 2580
+ },
+ "spark_parquet": 13467,
+ "kafka_deadletter": 25,
+ "seq_goc_khac_nhau_vao": 13176,
+ "seq_goc_khac_nhau_ra": 13176,
+ "ban_sao_trung_vao": 291,
+ "ban_sao_trung_ra": 291,
+ "trung_offset_o_dau_ra": 0,
+ "noi_dung_giong_het": true,
+ "moi_cam_bien_mot_partition": true,
+ "ban_ghi_den_sau_ban_moi_hon_cung_cam_bien": 760,
+ "do_tre_gio_p50_p99_max": [
+  2.0,
+  44.0,
+  47.0
+ ],
+ "DAT": true
+}

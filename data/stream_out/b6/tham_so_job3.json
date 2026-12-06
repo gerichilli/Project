@@ -1,0 +1,12 @@
+{
+ "out": "/data/stream_out/b6",
+ "mo_hinh": "dai_su_quan,mang_tram",
+ "kho_mo_hinh": "/models",
+ "lich_su": 200,
+ "max_files": 4,
+ "trigger": "availableNow",
+ "phien_ban": {
+  "lightgbm": "4.6.0",
+  "pandas": "2.0.3"
+ }
+}

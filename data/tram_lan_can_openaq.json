@@ -1,0 +1,951 @@
+{
+ "Ha Noi": [
+  {
+   "id": 2539,
+   "ten": "US Diplomatic Post: Hanoi",
+   "nha_cung_cap": "StateAir Hanoi",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.02177,
+   "lon": 105.819002,
+   "cach_km": 0.0,
+   "dau": "2016-01-30",
+   "cuoi": "2016-11-09",
+   "sensor_pm25": [
+    5049
+   ]
+  },
+  {
+   "id": 7441,
+   "ten": "Hanoi",
+   "nha_cung_cap": "AirNow",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.021939,
+   "lon": 105.818806,
+   "cach_km": 0.0,
+   "dau": "2016-11-09",
+   "cuoi": "2025-04-09",
+   "sensor_pm25": [
+    21632
+   ]
+  },
+  {
+   "id": 2161316,
+   "ten": "Thành Công",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0197,
+   "lon": 105.8147,
+   "cach_km": 0.5,
+   "dau": "2024-01-29",
+   "cuoi": "2024-02-27",
+   "sensor_pm25": [
+    7772020
+   ]
+  },
+  {
+   "id": 307169,
+   "ten": "nồng độ pm",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 21.027764483,
+   "lon": 105.834159739,
+   "cach_km": 1.7,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1742521
+   ]
+  },
+  {
+   "id": 2161304,
+   "ten": "Lê Trực",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0327,
+   "lon": 105.8329,
+   "cach_km": 1.9,
+   "dau": "2024-01-29",
+   "cuoi": "2024-01-31",
+   "sensor_pm25": [
+    7772096
+   ]
+  },
+  {
+   "id": 2161292,
+   "ten": "Số 46, phố Lưu Quang Vũ",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0152,
+   "lon": 105.7999,
+   "cach_km": 2.1,
+   "dau": "2024-01-29",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    7772032
+   ]
+  },
+  {
+   "id": 2161303,
+   "ten": "Kim Liên",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0074,
+   "lon": 105.8358,
+   "cach_km": 2.4,
+   "dau": "2024-01-29",
+   "cuoi": "2024-03-22",
+   "sensor_pm25": [
+    7772038
+   ]
+  },
+  {
+   "id": 2161301,
+   "ten": "Khương Trung",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.9949,
+   "lon": 105.8167,
+   "cach_km": 3.0,
+   "dau": "2024-01-29",
+   "cuoi": "2024-12-11",
+   "sensor_pm25": [
+    7772073
+   ]
+  },
+  {
+   "id": 4946813,
+   "ten": "Số 1 đường Giải Phóng - phường Bạch Mai - ĐHBK ",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0052,
+   "lon": 105.8418,
+   "cach_km": 3.0,
+   "dau": "2025-07-03",
+   "cuoi": "2026-11-19",
+   "sensor_pm25": [
+    13502154
+   ]
+  },
+  {
+   "id": 4946812,
+   "ten": "Công viên Nhân Chính - Khuất Duy Tiến",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0031,
+   "lon": 105.7947,
+   "cach_km": 3.3,
+   "dau": "2025-07-03",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    13502151
+   ]
+  },
+  {
+   "id": 2161300,
+   "ten": "Hoàn Kiếm",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0263,
+   "lon": 105.8515,
+   "cach_km": 3.4,
+   "dau": "2024-01-29",
+   "cuoi": "2024-01-31",
+   "sensor_pm25": [
+    7771988
+   ]
+  },
+  {
+   "id": 18,
+   "ten": "SPARTAN - Vietnam Acad. Sci.",
+   "nha_cung_cap": "Spartan",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.048,
+   "lon": 105.8,
+   "cach_km": 3.5,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    37
+   ]
+  },
+  {
+   "id": 1285357,
+   "ten": "SPARTAN - Vietnam Acad. Sci.",
+   "nha_cung_cap": "SPARTAN Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0478,
+   "lon": 105.8,
+   "cach_km": 3.5,
+   "dau": "2019-11-28",
+   "cuoi": "2020-06-23",
+   "sensor_pm25": [
+    6566240
+   ]
+  },
+  {
+   "id": 2161298,
+   "ten": "Đông Kinh Nghĩa Thục",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.032,
+   "lon": 105.8515,
+   "cach_km": 3.6,
+   "dau": "2024-01-29",
+   "cuoi": "2024-04-15",
+   "sensor_pm25": [
+    7772025
+   ]
+  },
+  {
+   "id": 2161299,
+   "ten": "Hàng Đậu",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0399,
+   "lon": 105.8473,
+   "cach_km": 3.6,
+   "dau": "2024-01-29",
+   "cuoi": "2024-11-26",
+   "sensor_pm25": [
+    7771996
+   ]
+  },
+  {
+   "id": 2161296,
+   "ten": "Đào Duy Từ",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0354,
+   "lon": 105.8529,
+   "cach_km": 3.8,
+   "dau": "2024-01-15",
+   "cuoi": "2025-06-10",
+   "sensor_pm25": [
+    7772040
+   ]
+  },
+  {
+   "id": 2161294,
+   "ten": "Cung thiếu nhi",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0284,
+   "lon": 105.8556,
+   "cach_km": 3.9,
+   "dau": "2024-01-29",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7772104
+   ]
+  },
+  {
+   "id": 2161314,
+   "ten": "Tây Hồ Tây",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0563,
+   "lon": 105.7974,
+   "cach_km": 4.4,
+   "dau": "2024-01-29",
+   "cuoi": "2024-03-22",
+   "sensor_pm25": [
+    7771972
+   ]
+  },
+  {
+   "id": 2161307,
+   "ten": "Mỹ Đình",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0269,
+   "lon": 105.7731,
+   "cach_km": 4.8,
+   "dau": "2024-01-28",
+   "cuoi": "2024-01-30",
+   "sensor_pm25": [
+    7771998
+   ]
+  },
+  {
+   "id": 2161295,
+   "ten": "Đầm Trấu",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0119,
+   "lon": 105.8644,
+   "cach_km": 4.9,
+   "dau": "2024-01-29",
+   "cuoi": "2024-01-30",
+   "sensor_pm25": [
+    7771992
+   ]
+  },
+  {
+   "id": 2161308,
+   "ten": "Phạm Văn Đồng",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.05,
+   "lon": 105.782,
+   "cach_km": 4.9,
+   "dau": "2024-01-22",
+   "cuoi": "2024-01-22",
+   "sensor_pm25": [
+    7772088
+   ]
+  },
+  {
+   "id": 2161318,
+   "ten": "Tứ Liên",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0639,
+   "lon": 105.8338,
+   "cach_km": 4.9,
+   "dau": "2024-01-29",
+   "cuoi": "2024-03-22",
+   "sensor_pm25": [
+    7772036
+   ]
+  },
+  {
+   "id": 2161313,
+   "ten": "Tân Mai",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.9883,
+   "lon": 105.8549,
+   "cach_km": 5.3,
+   "dau": "2024-01-29",
+   "cuoi": "2024-03-01",
+   "sensor_pm25": [
+    7772003
+   ]
+  },
+  {
+   "id": 2161291,
+   "ten": "Cầu Diễn",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0398,
+   "lon": 105.7652,
+   "cach_km": 5.9,
+   "dau": "2024-01-22",
+   "cuoi": "2024-12-11",
+   "sensor_pm25": [
+    7772023
+   ]
+  },
+  {
+   "id": 2161321,
+   "ten": "Văn Quán",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.972,
+   "lon": 105.7856,
+   "cach_km": 6.5,
+   "dau": "2024-01-29",
+   "cuoi": "2024-04-05",
+   "sensor_pm25": [
+    7772099
+   ]
+  },
+  {
+   "id": 4946811,
+   "ten": "556 Nguyễn Văn Cừ",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0491,
+   "lon": 105.8831,
+   "cach_km": 7.3,
+   "dau": "2025-07-03",
+   "cuoi": "2026-07-15",
+   "sensor_pm25": [
+    13502150
+   ]
+  },
+  {
+   "id": 2161315,
+   "ten": "Tây Mỗ",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0058,
+   "lon": 105.7485,
+   "cach_km": 7.5,
+   "dau": "2024-01-29",
+   "cuoi": "2024-02-07",
+   "sensor_pm25": [
+    7772004
+   ]
+  },
+  {
+   "id": 2161306,
+   "ten": "Minh Khai - Bắc Từ Liêm",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.05,
+   "lon": 105.74,
+   "cach_km": 8.8,
+   "dau": "2024-01-29",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    7772087
+   ]
+  },
+  {
+   "id": 2161309,
+   "ten": "Pháp Vân",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.9481,
+   "lon": 105.8493,
+   "cach_km": 8.8,
+   "dau": "2024-01-29",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7772016
+   ]
+  },
+  {
+   "id": 2161290,
+   "ten": "An Khánh",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0024,
+   "lon": 105.7181,
+   "cach_km": 10.7,
+   "dau": "2024-01-29",
+   "cuoi": "2025-06-10",
+   "sensor_pm25": [
+    7772012
+   ]
+  },
+  {
+   "id": 2161322,
+   "ten": "Võng La",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.1105,
+   "lon": 105.7605,
+   "cach_km": 11.6,
+   "dau": "2024-01-15",
+   "cuoi": "2024-01-15",
+   "sensor_pm25": [
+    7772079
+   ]
+  },
+  {
+   "id": 6123215,
+   "ten": "Dragon",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 20.9933,
+   "lon": 105.9441,
+   "cach_km": 13.4,
+   "dau": "2025-11-08",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    14581375
+   ]
+  },
+  {
+   "id": 2161293,
+   "ten": "Chúc Sơn",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.92,
+   "lon": 105.7123,
+   "cach_km": 15.8,
+   "dau": "2024-01-09",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7772046
+   ]
+  },
+  {
+   "id": 2161320,
+   "ten": "Vân Hà",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.1476,
+   "lon": 105.9159,
+   "cach_km": 17.2,
+   "dau": "2024-01-29",
+   "cuoi": "2025-06-10",
+   "sensor_pm25": [
+    7772059
+   ]
+  },
+  {
+   "id": 2161311,
+   "ten": "Sài Sơn",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.0167,
+   "lon": 105.6478,
+   "cach_km": 17.8,
+   "dau": "2024-01-23",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7772076
+   ]
+  },
+  {
+   "id": 2161302,
+   "ten": "Kim Bài",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.858,
+   "lon": 105.7656,
+   "cach_km": 19.0,
+   "dau": "2024-01-29",
+   "cuoi": "2024-12-08",
+   "sensor_pm25": [
+    7771977
+   ]
+  },
+  {
+   "id": 2161317,
+   "ten": "Thanh Xuân - Sóc Sơn",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.2287,
+   "lon": 105.7583,
+   "cach_km": 23.8,
+   "dau": "2024-01-29",
+   "cuoi": "2024-09-09",
+   "sensor_pm25": [
+    7772068
+   ]
+  },
+  {
+   "id": 2161305,
+   "ten": "Liên Quan",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.056,
+   "lon": 105.578,
+   "cach_km": 25.3,
+   "dau": "2024-01-23",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7772053
+   ]
+  },
+  {
+   "id": 2161312,
+   "ten": "Sóc Sơn",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 21.2575,
+   "lon": 105.8514,
+   "cach_km": 26.4,
+   "dau": "2024-01-29",
+   "cuoi": "2025-03-19",
+   "sensor_pm25": [
+    7772037
+   ]
+  },
+  {
+   "id": 2161310,
+   "ten": "Quảng Phú Cầu",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.7793,
+   "lon": 105.7851,
+   "cach_km": 27.2,
+   "dau": "2024-01-29",
+   "cuoi": "2024-12-07",
+   "sensor_pm25": [
+    7772109
+   ]
+  },
+  {
+   "id": 2161323,
+   "ten": "Xuân Mai",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.8994,
+   "lon": 105.5773,
+   "cach_km": 28.5,
+   "dau": "2024-01-29",
+   "cuoi": "2025-03-17",
+   "sensor_pm25": [
+    7772015
+   ]
+  },
+  {
+   "id": 2161319,
+   "ten": "Vân Đình",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.7339,
+   "lon": 105.7703,
+   "cach_km": 32.4,
+   "dau": "2024-01-29",
+   "cuoi": "2025-02-05",
+   "sensor_pm25": [
+    7771984
+   ]
+  },
+  {
+   "id": 2161297,
+   "ten": "Đội Bình",
+   "nha_cung_cap": "Hanoi Air Quality Monitoring Network",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 20.6486,
+   "lon": 105.8204,
+   "cach_km": 41.5,
+   "dau": "2024-01-29",
+   "cuoi": "2024-10-02",
+   "sensor_pm25": [
+    7771980
+   ]
+  }
+ ],
+ "TP.HCM": [
+  {
+   "id": 7440,
+   "ten": "US Diplomatic Post: Ho Chi Minh City",
+   "nha_cung_cap": "Ho Chi Minh City",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 10.782773,
+   "lon": 106.700035,
+   "cach_km": 0.0,
+   "dau": "2016-11-09",
+   "cuoi": "2025-03-04",
+   "sensor_pm25": [
+    21631
+   ]
+  },
+  {
+   "id": 2446,
+   "ten": "US Diplomatic Post: Ho Chi Minh City",
+   "nha_cung_cap": "Ho Chi Minh City",
+   "tram_chuan": true,
+   "di_dong": false,
+   "lat": 10.783041,
+   "lon": 106.700722,
+   "cach_km": 0.1,
+   "dau": "2016-02-29",
+   "cuoi": "2016-11-09",
+   "sensor_pm25": [
+    4681
+   ]
+  },
+  {
+   "id": 6273386,
+   "ten": "VNUHCMUS CAMPUS 1",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.761968,
+   "lon": 106.682582,
+   "cach_km": 3.0,
+   "dau": "2026-03-16",
+   "cuoi": "2026-03-30",
+   "sensor_pm25": [
+    15694534
+   ]
+  },
+  {
+   "id": 3276359,
+   "ten": "CMT8",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.78533,
+   "lon": 106.67029,
+   "cach_km": 3.3,
+   "dau": "2024-11-19",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    11357424
+   ]
+  },
+  {
+   "id": 6068138,
+   "ten": "Care Centre",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.774491,
+   "lon": 106.661026,
+   "cach_km": 4.4,
+   "dau": "2025-10-09",
+   "cuoi": "2025-12-08",
+   "sensor_pm25": [
+    14325346
+   ]
+  },
+  {
+   "id": 268935,
+   "ten": "od5",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.715946249,
+   "lon": 106.729752682,
+   "cach_km": 8.1,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1553316
+   ]
+  },
+  {
+   "id": 268816,
+   "ten": "outdoor",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.694526659,
+   "lon": 106.721235998,
+   "cach_km": 10.1,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1552804
+   ]
+  },
+  {
+   "id": 268821,
+   "ten": "outdoor2",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.694870278,
+   "lon": 106.721544452,
+   "cach_km": 10.1,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1552809
+   ]
+  },
+  {
+   "id": 268929,
+   "ten": "od3",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.694685455,
+   "lon": 106.721574962,
+   "cach_km": 10.1,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1553310
+   ]
+  },
+  {
+   "id": 268937,
+   "ten": "od6",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.694870278,
+   "lon": 106.721540764,
+   "cach_km": 10.1,
+   "dau": "",
+   "cuoi": "",
+   "sensor_pm25": [
+    1553318
+   ]
+  },
+  {
+   "id": 6497944,
+   "ten": "Ngoai phong",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.851956346,
+   "lon": 106.772126891,
+   "cach_km": 11.0,
+   "dau": "2026-08-20",
+   "cuoi": "2026-08-22",
+   "sensor_pm25": [
+    17313797
+   ]
+  },
+  {
+   "id": 6475641,
+   "ten": "Lầu 2 VP ngoài nhà",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.8437064,
+   "lon": 106.7952085,
+   "cach_km": 12.4,
+   "dau": "2026-08-05",
+   "cuoi": "2026-08-06",
+   "sensor_pm25": [
+    17150189
+   ]
+  },
+  {
+   "id": 6477970,
+   "ten": "Ngoai nha",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.8437064,
+   "lon": 106.7952085,
+   "cach_km": 12.4,
+   "dau": "2026-08-07",
+   "cuoi": "2026-08-19",
+   "sensor_pm25": [
+    17167220
+   ]
+  },
+  {
+   "id": 6477971,
+   "ten": "Ngoai nha",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.8437064,
+   "lon": 106.7952085,
+   "cach_km": 12.4,
+   "dau": "2026-08-07",
+   "cuoi": "2026-08-07",
+   "sensor_pm25": [
+    17167219
+   ]
+  },
+  {
+   "id": 6473874,
+   "ten": "Ngoai phong",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.844841172,
+   "lon": 106.794992387,
+   "cach_km": 12.5,
+   "dau": "2026-08-04",
+   "cuoi": "2026-08-05",
+   "sensor_pm25": [
+    17137235
+   ]
+  },
+  {
+   "id": 6529522,
+   "ten": "2E5 nn",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.847022698,
+   "lon": 106.794313453,
+   "cach_km": 12.5,
+   "dau": "2026-09-08",
+   "cuoi": "2026-09-08",
+   "sensor_pm25": [
+    17545843
+   ]
+  },
+  {
+   "id": 6531525,
+   "ten": "E5nn",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.846996684,
+   "lon": 106.794217564,
+   "cach_km": 12.5,
+   "dau": "2026-09-09",
+   "cuoi": "2026-09-10",
+   "sensor_pm25": [
+    17560414
+   ]
+  },
+  {
+   "id": 6529523,
+   "ten": "Phong nuoc nn",
+   "nha_cung_cap": "HabitatMap",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.846920949,
+   "lon": 106.794846542,
+   "cach_km": 12.6,
+   "dau": "2026-09-08",
+   "cuoi": "2026-09-08",
+   "sensor_pm25": [
+    17545842
+   ]
+  },
+  {
+   "id": 4743591,
+   "ten": "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM, Cơ sở Linh Trung.",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.876939,
+   "lon": 106.797617,
+   "cach_km": 14.9,
+   "dau": "2025-06-15",
+   "cuoi": "2025-06-15",
+   "sensor_pm25": [
+    13332026
+   ]
+  },
+  {
+   "id": 6552005,
+   "ten": "Linh Trung (Vietnam)",
+   "nha_cung_cap": "AirGradient",
+   "tram_chuan": false,
+   "di_dong": false,
+   "lat": 10.87691,
+   "lon": 106.79757,
+   "cach_km": 14.9,
+   "dau": "2026-11-10",
+   "cuoi": "2026-12-01",
+   "sensor_pm25": [
+    17769429
+   ]
+  }
+ ]
+}

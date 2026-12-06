@@ -1,0 +1,9 @@
+# Thư viện cho các script chạy trên máy (scripts/) và notebook.
+# Các job Spark và bộ phát lại chạy trong Docker, thư viện của chúng khai trong streaming/*/Dockerfile.
+pandas==2.2.3
+numpy==2.2.0
+pyarrow==21.0.0
+lightgbm==4.7.0
+matplotlib==3.9.3
+# chỉ cần khi mở notebook DO-AN-DS200.ipynb
+jupyter

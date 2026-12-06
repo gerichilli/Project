@@ -1,0 +1,22 @@
+{
+ "nguong_tren": 1000.0,
+ "g": 3,
+ "cap_offline": 72,
+ "k_nguyen": 6,
+ "k_thap_phan": 4,
+ "D": 80,
+ "che_do": "cung_gio",
+ "W": 72,
+ "so_ngay": 14,
+ "nguong_z": 10.0,
+ "mad_san": 0.2,
+ "W_dz": 72,
+ "san_dz": 0.1,
+ "nguong_dz": 10.0,
+ "R": 25.0,
+ "c": 2.0,
+ "min_lan_can": 3,
+ "tram_hong": [
+  2161306
+ ]
+}

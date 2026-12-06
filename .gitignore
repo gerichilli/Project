@@ -1,0 +1,22 @@
+# bí mật và file tạm
+.env
+.DS_Store
+__pycache__/
+~$*
+.ipynb_checkpoints/
+
+# dữ liệu thô tải từ OpenAQ (tải lại bằng scripts/buoc0)
+data/openaq_raw/
+
+# bài báo tham khảo: có bản quyền, chỉ giữ danh mục
+TLTK/*.pdf
+
+# đầu ra thô và checkpoint của Spark: nặng, chạy lại là có. Chỉ giữ file tổng hợp.
+data/stream_out/*/*
+!data/stream_out/*/*.json
+!data/stream_out/run4/manifest.parquet
+data/buoc7/*
+!data/buoc7/*.json
+data/demo/*/chk_*/
+data/demo/*/scored/
+data/demo/lan_demo/
